@@ -9,304 +9,320 @@
       "Canada",
       "United Kingdom"
     ],
-    "language": "English"
+    "language": "English",
+    "expertsNeeded": 200
   },
   "kit": {
     "audience": {
-      "summary": "PhD electrical engineers working in academia, semiconductor and RF companies, power and energy firms, defense labs and research institutes. Many are postdocs, faculty and senior R&D staff who want paid work that fits around demanding schedules. Reach them through IEEE society channels, journals, research-focused LinkedIn targeting and engineering communities.",
+      "summary": "These are PhD-holding electrical engineers: IC and RF designers, power systems and power electronics researchers, signal processing and communications specialists, and control and photonics faculty. Most hold full-time industry, national lab or faculty roles. They are easiest to reach through IEEE society channels, LinkedIn with precise title and skill targeting, and intent-based search for flexible expert work.",
       "places": [
         {
           "category": "Association",
           "name": "IEEE",
-          "note": "Largest professional body for EE PhDs; societies give precise sub-field targeting."
+          "note": "The largest professional body for EEs; society memberships make precise sub-field targeting possible.",
+          "url": "https://www.ieee.org"
         },
         {
           "category": "Association",
-          "name": "IEEE Solid-State Circuits Society (SSCS)",
-          "note": "Core community of analog, mixed-signal and digital IC researchers."
+          "name": "IEEE Solid-State Circuits Society",
+          "note": "Analog, mixed-signal and digital IC designers, many with PhDs.",
+          "url": "https://sscs.ieee.org"
+        },
+        {
+          "category": "Association",
+          "name": "IEEE Power & Energy Society",
+          "note": "Grid, power systems and energy researchers across utilities, labs and universities.",
+          "url": "https://www.ieee-pes.org"
+        },
+        {
+          "category": "Association",
+          "name": "IEEE Microwave Theory and Technology Society",
+          "note": "RF, microwave and mmWave specialists with a strong doctoral base.",
+          "url": "https://www.mtt.org"
         },
         {
           "category": "Association",
           "name": "IEEE Signal Processing Society",
-          "note": "Signal processing and ML-adjacent PhDs who already follow AI closely."
+          "note": "DSP, machine learning and sensing researchers who already work close to AI.",
+          "url": "https://signalprocessingsociety.org"
         },
         {
           "category": "Association",
-          "name": "IEEE Power Electronics Society",
-          "note": "Power conversion, grid and EV researchers with strong industry ties."
-        },
-        {
-          "category": "Association",
-          "name": "IEEE Microwave Theory and Technology Society (MTT-S)",
-          "note": "RF, microwave and mmWave specialists, a niche that is hard to reach."
-        },
-        {
-          "category": "Association",
-          "name": "Optica",
-          "note": "Photonics and optical communications PhDs, overlapping with EE."
+          "name": "The Institution of Engineering and Technology",
+          "note": "Chartered engineers and researchers in the UK.",
+          "url": "https://www.theiet.org"
         },
         {
           "category": "Journal",
           "name": "IEEE Journal of Solid-State Circuits",
-          "note": "Top venue for circuit designers; its authors are an ideal audience."
+          "note": "Where IC design PhDs publish; its readers and authors are the core audience.",
+          "url": ""
         },
         {
           "category": "Journal",
-          "name": "IEEE Transactions on Power Electronics",
-          "note": "Reaches power electronics and energy conversion researchers."
-        },
-        {
-          "category": "Journal",
-          "name": "IEEE Transactions on Signal Processing",
-          "note": "Readers are theory-strong PhDs in estimation, communications and ML."
+          "name": "IEEE Transactions on Power Systems",
+          "note": "Reaches power systems researchers and utility R&D engineers.",
+          "url": ""
         },
         {
           "category": "Journal",
           "name": "IEEE Transactions on Microwave Theory and Techniques",
-          "note": "Primary journal for RF and microwave engineers."
+          "note": "The main archival venue for RF and microwave authors.",
+          "url": ""
+        },
+        {
+          "category": "Journal",
+          "name": "IEEE Transactions on Signal Processing",
+          "note": "Signal processing and communications authors with strong math backgrounds.",
+          "url": ""
+        },
+        {
+          "category": "Journal",
+          "name": "IEEE Transactions on Information Theory",
+          "note": "Coding, information theory and wireless theory researchers.",
+          "url": ""
         },
         {
           "category": "Journal",
           "name": "Proceedings of the IEEE",
-          "note": "Broad readership of senior researchers across all EE sub-fields."
+          "note": "Broad-reach flagship read by senior EE academics and industry researchers.",
+          "url": ""
         },
         {
           "category": "Conference",
-          "name": "IEEE International Solid-State Circuits Conference (ISSCC)",
-          "note": "Flagship IC design meeting each February in San Francisco."
+          "name": "ISSCC 2027",
+          "note": "Premier venue for IC designers; heavy in AI accelerator and memory circuit work.",
+          "url": "https://www.isscc.org"
         },
         {
           "category": "Conference",
-          "name": "IEEE Applied Power Electronics Conference (APEC)",
-          "note": "Largest power electronics gathering, academic and industry."
+          "name": "IEDM 2026",
+          "note": "Devices and semiconductor technology researchers from industry and academia.",
+          "url": "https://ieee-iedm.org"
         },
         {
           "category": "Conference",
-          "name": "IEEE International Microwave Symposium (IMS)",
-          "note": "Annual RF and microwave meeting with a large exhibition."
+          "name": "DAC 2027",
+          "note": "EDA and chip design community, including a PhD research track.",
+          "url": "https://www.dac.com"
         },
         {
           "category": "Conference",
-          "name": "Design Automation Conference (DAC)",
-          "note": "EDA and chip design audience, increasingly focused on AI."
+          "name": "IMS 2027",
+          "note": "Largest RF and microwave gathering, with RFIC, systems and measurement tracks.",
+          "url": "https://ims-ieee.org"
         },
         {
           "category": "Conference",
-          "name": "IEEE ICASSP",
-          "note": "Signal processing flagship with a heavy ML and AI crowd."
+          "name": "APEC 2027",
+          "note": "Power electronics practitioners and researchers working on converters, GaN and SiC.",
+          "url": "https://apec-conf.org"
         },
         {
           "category": "Conference",
-          "name": "IEEE International Electron Devices Meeting (IEDM)",
-          "note": "Device physics and process researchers, held each December."
+          "name": "IEEE PES General Meeting 2027",
+          "note": "Flagship meeting for power and energy systems engineers and academics.",
+          "url": "https://pes-gm.org"
         },
         {
           "category": "Community",
-          "name": "r/ElectricalEngineering",
-          "note": "Large subreddit; useful for contextual and organic reach."
+          "name": "r/ECE",
+          "note": "Large electrical and computer engineering subreddit; useful for awareness, though it skews toward students.",
+          "url": "https://www.reddit.com/r/ECE/"
         },
         {
           "category": "Community",
-          "name": "r/AskEngineers",
-          "note": "Technical Q&A audience with many experienced engineers."
+          "name": "Electrical Engineering Stack Exchange",
+          "note": "Technical Q&A where experienced engineers answer detailed questions.",
+          "url": "https://electronics.stackexchange.com"
         },
         {
           "category": "Community",
           "name": "EEVblog Forum",
-          "note": "Long-running forum of practicing electronics engineers."
+          "note": "Long-running forum of practicing electronics engineers across analog, RF and power.",
+          "url": "https://www.eevblog.com/forum/"
         },
         {
           "category": "Community",
           "name": "IEEE Collabratec",
-          "note": "Professional network for IEEE members and researchers."
+          "note": "IEEE's professional networking platform, organized by technical interest.",
+          "url": "https://ieee-collabratec.ieee.org"
         },
         {
           "category": "Community",
-          "name": "All About Circuits Forum",
-          "note": "Active circuit design discussion with experienced engineers."
-        },
-        {
-          "category": "Community",
-          "name": "Analog Devices EngineerZone",
-          "note": "Practitioner community for analog, RF and power design."
+          "name": "IEEE Spectrum",
+          "note": "Magazine and newsletters read by engineers across every EE sub-field.",
+          "url": "https://spectrum.ieee.org"
         }
       ],
       "upcomingEvents": [
         {
-          "name": "IEEE International Solid-State Circuits Conference (ISSCC 2027)",
+          "name": "IEDM 2026",
+          "dates": "Dec 12–16, 2026",
+          "location": "San Francisco, CA",
+          "whyItMatters": "Imminent gathering of device, process and semiconductor technology researchers.",
+          "sourceUrl": "https://ieee-iedm.org/"
+        },
+        {
+          "name": "ISSCC 2027",
           "dates": "Feb 14–18, 2027",
           "location": "San Francisco, CA",
-          "whyItMatters": "Flagship meeting for IC and SoC designers; strong source of PhD circuit specialists.",
+          "whyItMatters": "Draws IC designers across analog, RF, memory and AI accelerator circuits.",
           "sourceUrl": "https://www.isscc.org/"
         },
         {
-          "name": "OFC 2027 (Optical Fiber Communication Conference)",
-          "dates": "Mar 7–11, 2027",
-          "location": "Los Angeles, CA",
-          "whyItMatters": "Optical communications and photonics engineers working on AI data center interconnect.",
-          "sourceUrl": "https://www.laconventioncenter.com/events/detail/ofc-2027"
-        },
-        {
-          "name": "IEEE Applied Power Electronics Conference (APEC 2027)",
+          "name": "APEC 2027",
           "dates": "Mar 7–11, 2027",
           "location": "New Orleans, LA",
-          "whyItMatters": "Largest power electronics conference; reaches converter, GaN and SiC specialists.",
+          "whyItMatters": "Largest power electronics conference, with technical sessions and a 300+ company exhibition.",
           "sourceUrl": "https://apec-conf.org/"
         },
         {
-          "name": "IEEE International Microwave Symposium (IMS 2027)",
+          "name": "IMS 2027",
           "dates": "May 23–28, 2027",
           "location": "San Antonio, TX",
-          "whyItMatters": "Gathers RF, microwave and terahertz researchers, including RFIC specialists.",
+          "whyItMatters": "Largest RF and microwave meeting, spanning RFIC, systems and measurement.",
           "sourceUrl": "https://ims-ieee.org/"
         },
         {
-          "name": "Design Automation Conference (DAC 2027)",
+          "name": "DAC 2027",
           "dates": "Jul 11–14, 2027",
           "location": "San Jose, CA",
-          "whyItMatters": "EDA and chip design community, where AI for chip design is a core theme.",
+          "whyItMatters": "Core event for EDA and chip design researchers, including doctoral work.",
           "sourceUrl": "https://ieee-ceda.org/event/conference/2027-64th-ieeeacm-design-automation-conference"
+        },
+        {
+          "name": "IEEE PES General Meeting 2027",
+          "dates": "Jul 25–29, 2027",
+          "location": "San Francisco, CA",
+          "whyItMatters": "Flagship meeting for power systems researchers, utilities and academics.",
+          "sourceUrl": "https://pes-gm.org/"
         }
       ],
       "jobTitles": [
-        "Research Scientist",
-        "Senior Design Engineer",
-        "RFIC Design Engineer",
-        "Principal Engineer",
-        "Postdoctoral Researcher",
-        "Assistant Professor of Electrical Engineering",
-        "Power Electronics Engineer",
-        "Signal Processing Scientist"
+        "Research Scientist, Electrical Engineering",
+        "Principal Engineer, IC Design",
+        "RF/Microwave Design Engineer",
+        "Power Systems Researcher",
+        "Assistant/Associate Professor of Electrical Engineering",
+        "Senior Signal Processing Engineer",
+        "Postdoctoral Researcher, Electrical Engineering",
+        "Staff Engineer, Power Electronics"
       ],
       "searchTerms": [
-        "remote jobs for PhD electrical engineers",
+        "PhD electrical engineer remote contract work",
         "flexible side work for engineering PhD",
-        "paid AI training electrical engineer",
-        "freelance expert electrical engineering consulting",
-        "remote part-time work postdoc engineering",
-        "evaluate AI models engineering expert",
-        "PhD side income remote",
-        "technical expert contract work remote"
+        "AI training jobs for electrical engineers",
+        "expert freelance consulting electrical engineering PhD",
+        "paid remote work for professors",
+        "part-time work evaluating AI engineering",
+        "remote expert review jobs STEM PhD",
+        "side income for postdocs engineering"
       ],
       "motivations": [
-        "Earn meaningful supplemental income alongside a postdoc, faculty or industry R&D role",
-        "Work on a schedule that fits around research deadlines, tape-outs and teaching",
-        "Get hands-on exposure to frontier AI models and see where they fail on technical problems",
-        "Apply specialist knowledge to something beyond a single employer or lab",
-        "Contribute to AI that gives reliable answers on safety-critical engineering questions"
+        "Supplement academic or postdoc income with well-paid hourly work",
+        "Add flexible income without leaving a primary research or industry role",
+        "Gain direct experience with frontier AI models and see how they handle EE problems",
+        "Use deep technical expertise outside the confines of a single employer's projects",
+        "Help ensure AI gives correct answers on engineering questions that matter"
       ]
     },
     "angles": [
       {
         "id": "A",
-        "name": "Expert Rate",
-        "headline": "Paid at expert rates to evaluate AI on electrical engineering",
-        "rationale": "PhD EEs are used to being underpaid in academia and constrained at employers, so a clear $80–$150 hourly rate for specialist judgment is the most concrete draw.",
-        "leadValueProp": "Compensation",
-        "supportingValueProps": [
-          "Flexible hours",
-          "Impact"
-        ]
+        "name": "Doctorate Rate",
+        "headline": "Your EE doctorate, paid $80–$150 an hour",
+        "rationale": "Postdocs, faculty and industry researchers are used to salaried or grant-funded pay, so a clear hourly rate at doctoral level is a concrete reason to look.",
+        "leadValueProp": "Compensation"
       },
       {
         "id": "B",
-        "name": "Frontier Access",
-        "headline": "Test frontier AI against the hardest EE problems you know",
-        "rationale": "Circuit, RF and signal processing researchers are curious how far current models actually reason on derivations, design tradeoffs and simulation, and this work gives them direct access.",
-        "leadValueProp": "Frontier AI access",
-        "supportingValueProps": [
-          "Compensation",
-          "Flexible hours"
-        ]
+        "name": "Your Schedule",
+        "headline": "Expert AI work that fits around your lab or firm",
+        "rationale": "EE PhDs hold demanding primary roles with tape-outs, grant cycles and teaching loads, so no shifts and no minimum hours is what lets them say yes.",
+        "leadValueProp": "Flexible hours"
       },
       {
         "id": "C",
-        "name": "Engineering Impact",
-        "headline": "Your engineering judgment shapes how AI reasons about hardware",
-        "rationale": "Engineers who work on safety-critical systems care that AI answers about power, RF and circuits are correct, and their review directly improves that reliability.",
-        "leadValueProp": "Impact",
-        "supportingValueProps": [
-          "Frontier AI access",
-          "Compensation"
-        ]
+        "name": "Frontier Access",
+        "headline": "Test frontier AI against real electrical engineering problems",
+        "rationale": "Circuit, signal and power engineers increasingly use AI in their own work and want first-hand knowledge of where today's models succeed and fail.",
+        "leadValueProp": "Frontier AI access"
       }
     ],
-    "landingPage": {
-      "title": "Outlier | Paid AI expert work for PhD electrical engineers",
-      "html": "<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'><title>Outlier | Paid AI expert work for PhD electrical engineers</title><link rel='preconnect' href='https://fonts.googleapis.com'><link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap'><style>*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:#4A4A55;line-height:1.6;background:#fff}h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;margin:0;line-height:1.15}.wrap{max-width:1080px;margin:0 auto;padding:0 24px}.hero{background:#0B0B0F;color:#fff;padding:24px 0 96px}.nav{display:flex;align-items:center;justify-content:space-between;margin-bottom:80px}.logo{display:flex;align-items:center;gap:10px;font-family:'Space Grotesk',system-ui,sans-serif;font-weight:700;font-size:20px;color:#fff}.logo i{display:block;width:22px;height:22px;border-radius:7px;background:#6E56FF}.eyebrow{color:#6E56FF;font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:20px}.hero h1{font-size:clamp(34px,6vw,60px);max-width:820px;font-weight:700}.hero p.sub{font-size:19px;max-width:660px;color:#D9D9E0;margin:24px 0 32px}.btn{display:inline-block;background:#6E56FF;color:#fff;text-decoration:none;font-weight:600;padding:14px 28px;border-radius:12px}.meta{margin-top:24px;font-size:15px;color:#B8B8C4}section{padding:80px 0}.alt{background:#F7F7F8}h2{font-size:clamp(26px,4vw,36px);color:#0B0B0F;margin-bottom:12px}.lead{max-width:640px;margin:0 0 40px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:#fff;border:1px solid #E4E4EA;border-radius:14px;padding:28px}.card h3{font-size:20px;color:#0B0B0F;margin-bottom:10px}.card p{margin:0}.num{display:inline-block;color:#6E56FF;font-weight:700;font-family:'Space Grotesk',system-ui,sans-serif;margin-bottom:8px}ul.req{margin:0;padding-left:20px}ul.req li{margin-bottom:10px}.faq{border-top:1px solid #E4E4EA;padding:22px 0}.faq h3{font-size:19px;color:#0B0B0F;margin-bottom:8px}.faq p{margin:0}.cta{background:#0B0B0F;color:#fff;text-align:center;padding:80px 0}.cta h2{color:#fff}.cta p{color:#D9D9E0;max-width:560px;margin:12px auto 28px}footer{padding:32px 0;text-align:center;font-size:14px;color:#4A4A55;border-top:1px solid #E4E4EA}@media(max-width:720px){.grid,.grid3{grid-template-columns:1fr}section{padding:56px 0}.nav{margin-bottom:48px}.hero{padding-bottom:64px}}</style></head><body><header class='hero'><div class='wrap'><div class='nav'><div class='logo'><i></i>Outlier</div></div><div class='eyebrow'>For PhD electrical engineers</div><h1>Paid at expert rates to evaluate AI on electrical engineering</h1><p class='sub'>Use your doctoral training in circuits, signals, RF, power or electromagnetics to assess and improve frontier AI models. Work remotely, on your own schedule.</p><a class='btn' href='#apply'>Apply</a><div class='meta'>$80–$150 per hour (USD) · Fully remote · Flexible hours</div></div></header><section><div class='wrap'><h2>Why electrical engineers work with Outlier</h2><p class='lead'>Research and R&amp;D roles are demanding. This work is designed to fit around them.</p><div class='grid'><div class='card'><h3>Compensation</h3><p>Competitive hourly pay of $80–$150, reflecting the depth of a doctorate in electrical engineering.</p></div><div class='card'><h3>Flexible hours</h3><p>Fully remote with no shifts and no minimum hours, so it works around tape-outs, grant deadlines and teaching.</p></div><div class='card'><h3>Frontier AI access</h3><p>Work hands-on with today's most capable models on derivations, design tradeoffs and analysis. You see what they get right and wrong, which is useful for your own research and practice.</p></div><div class='card'><h3>Impact</h3><p>Your judgment shapes models that will help people make high-stakes, consequential decisions, including technical ones in power, RF and hardware.</p></div></div></div></section><section class='alt'><div class='wrap'><h2>Who we're looking for</h2><p class='lead'>Experts with deep, verifiable training in electrical engineering.</p><div class='card'><ul class='req'><li>A PhD in electrical engineering or a closely related field, such as electrical and computer engineering, applied physics or photonics.</li><li>Based in the United States, Canada or the United Kingdom.</li><li>Fluent written English, since tasks involve clear technical explanation.</li><li>Depth in an area such as analog or digital circuits, RF and microwave, power electronics, signal processing, communications, controls or electromagnetics.</li></ul></div></div></section><section><div class='wrap'><h2>How it works</h2><p class='lead'>A short path from application to paid work.</p><div class='grid3'><div class='card'><span class='num'>01</span><h3>Apply and verify</h3><p>Submit your details and confirm your doctoral credential.</p></div><div class='card'><span class='num'>02</span><h3>Short assessment</h3><p>Complete a brief assessment in your area of expertise.</p></div><div class='card'><span class='num'>03</span><h3>Pick up paid tasks</h3><p>Choose tasks that match your specialty and work when it suits you.</p></div></div></div></section><section class='alt'><div class='wrap'><h2>Questions</h2><div class='faq'><h3>Do I need AI or machine learning experience?</h3><p>No. We need your electrical engineering expertise and careful technical judgment. Task guidelines explain the rest.</p></div><div class='faq'><h3>Can I do this alongside a full-time role?</h3><p>Yes. There are no shifts and no minimum hours, so many experts fit it around a faculty, postdoc or industry position.</p></div><div class='faq'><h3>What does the work involve?</h3><p>You review and write technical problems and evaluate model responses in your field, giving feedback that is used to improve the models.</p></div></div></section><div class='cta' id='apply'><div class='wrap'><h2>Bring your EE expertise to AI</h2><p>$80–$150 per hour, fully remote, on your schedule. PhD required; open to US, Canada and UK residents.</p><a class='btn' href='#apply'>Apply</a></div></div><footer>Outlier · a Scale AI company</footer></body></html>"
-    },
+    "landingPageHtml": "<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'><title>Outlier | Expert work for PhD electrical engineers</title><link rel='preconnect' href='https://fonts.googleapis.com'><link href='https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap' rel='stylesheet'><style>*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:#4A4A55;background:#fff;line-height:1.6}h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;color:#0B0B0F;margin:0}.wrap{max-width:1080px;margin:0 auto;padding:0 24px}header{background:#0B0B0F;padding:20px 0}.brand{display:flex;align-items:center;gap:10px;color:#fff;font-family:'Space Grotesk',system-ui,sans-serif;font-weight:700;font-size:20px}.mark{width:22px;height:22px;background:#6E56FF;border-radius:6px}.hero{background:#0B0B0F;color:#fff;padding:72px 0 96px}.hero h1{color:#fff;font-size:clamp(34px,6vw,60px);line-height:1.08;max-width:820px}.eyebrow{display:inline-block;color:#6E56FF;font-weight:600;font-size:14px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:20px}.sub{font-size:19px;color:#D7D7DE;max-width:660px;margin:24px 0 32px}.btn{display:inline-block;background:#6E56FF;color:#fff;text-decoration:none;font-weight:600;padding:14px 28px;border-radius:12px}.meta{margin-top:24px;color:#B4B4C0;font-size:15px}section{padding:80px 0}.alt{background:#F7F7F8}h2{font-size:clamp(26px,4vw,36px);margin-bottom:40px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.card{background:#fff;border:1px solid #E4E4EA;border-radius:14px;padding:28px}.card h3{font-size:19px;margin-bottom:10px}.card p{margin:0;font-size:15px}.tag{display:block;width:28px;height:4px;background:#6E56FF;border-radius:2px;margin-bottom:18px}.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}ul{padding-left:20px;margin:0}li{margin-bottom:10px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.num{font-family:'Space Grotesk',system-ui,sans-serif;color:#6E56FF;font-weight:700;font-size:15px;margin-bottom:10px}.faq{border:1px solid #E4E4EA;border-radius:12px;padding:22px 24px;margin-bottom:14px;background:#fff}.faq h3{font-size:18px;margin-bottom:8px}.faq p{margin:0}.cta{background:#0B0B0F;color:#fff;text-align:center}.cta h2{color:#fff;margin-bottom:16px}.cta p{color:#D7D7DE;max-width:560px;margin:0 auto 28px}footer{background:#0B0B0F;color:#9A9AA8;text-align:center;padding:28px 24px;font-size:14px;border-top:1px solid #23232B}@media(max-width:720px){.grid,.two,.steps{grid-template-columns:1fr}section{padding:56px 0}.hero{padding:48px 0 64px}}</style></head><body><header><div class='wrap'><div class='brand'><span class='mark'></span>Outlier</div></div></header><main><div class='hero'><div class='wrap'><span class='eyebrow'>For PhD electrical engineers</span><h1>Your EE doctorate, paid $80–$150 an hour</h1><p class='sub'>Outlier pays credentialed electrical engineers to evaluate and improve frontier AI models on circuits, signals, power and RF problems. Work remotely, around the job you already have.</p><a class='btn' href='#apply'>Apply now</a><p class='meta'>$80–$150 per hour (USD) · Fully remote · Flexible hours</p></div></div><section><div class='wrap'><h2>Why experts work with Outlier</h2><div class='grid'><div class='card'><span class='tag'></span><h3>Compensation</h3><p>Competitive hourly pay of $80–$150, set at the level of your doctoral training and subject expertise.</p></div><div class='card'><span class='tag'></span><h3>Flexible hours</h3><p>Fully remote with no shifts and no minimum hours. Fit tasks around tape-outs, grant deadlines or teaching.</p></div><div class='card'><span class='tag'></span><h3>Frontier AI access</h3><p>Work hands-on with today's most capable models and see how they handle analog design, control theory or grid analysis.</p></div><div class='card'><span class='tag'></span><h3>Impact</h3><p>Your judgment shapes models that people will rely on for high-stakes engineering and technical decisions.</p></div></div></div></section><section class='alt'><div class='wrap'><h2>Who we're looking for</h2><div class='two'><ul><li>A completed PhD in electrical engineering or a closely related field such as electronics, power systems, RF, photonics, signal processing or controls.</li><li>Current or recent work in research, academia or industry where you apply that expertise.</li><li>Residence in the United States, Canada or the United Kingdom.</li></ul><ul><li>Professional-level written English.</li><li>Careful, rigorous judgment: you can tell a correct derivation from a plausible one.</li><li>Comfort working independently and remotely on your own schedule.</li></ul></div></div></section><section><div class='wrap'><h2>How it works</h2><div class='steps'><div class='card'><div class='num'>01</div><h3>Apply and verify</h3><p>Submit your details and confirm your doctoral credential.</p></div><div class='card'><div class='num'>02</div><h3>Short assessment</h3><p>Complete a brief assessment on electrical engineering problems in your specialty.</p></div><div class='card'><div class='num'>03</div><h3>Pick up paid tasks</h3><p>Choose tasks that match your expertise and work whenever it suits you.</p></div></div></div></section><section class='alt'><div class='wrap'><h2>Questions</h2><div class='faq'><h3>What kind of work is it?</h3><p>You review, write and grade technical content for AI models, such as checking solutions to circuit or power systems problems and explaining where a model's reasoning goes wrong.</p></div><div class='faq'><h3>Can I do this alongside a full-time job?</h3><p>Yes. There are no shifts and no minimum hours, so you decide how much to take on and when.</p></div><div class='faq'><h3>Do I need AI or machine learning experience?</h3><p>No. We need your engineering expertise and judgment. Familiarity with AI tools helps but is not required.</p></div></div></section><section class='cta' id='apply'><div class='wrap'><h2>Bring your electrical engineering expertise to AI</h2><p>Apply today to be considered for paid, remote expert work at $80–$150 per hour.</p><a class='btn' href='#apply'>Apply now</a></div></section></main><footer>Outlier · a Scale AI company</footer></body></html>",
     "ads": [
       {
         "channel": "LinkedIn",
         "angle": "A",
-        "headline": "Paid expert work for EE PhDs: $80–$150/hr, fully remote",
-        "body": "Review and evaluate frontier AI on circuits, signals and EM problems. $80–$150/hr, remote, no minimum hours. PhD required."
+        "headline": "EE PhDs: earn $80–$150/hr evaluating frontier AI",
+        "body": "Outlier pays PhD electrical engineers to evaluate AI reasoning on circuits, signals and power systems. Remote, $80–$150/hr."
       },
       {
         "channel": "LinkedIn",
         "angle": "B",
-        "headline": "Put your EE expertise to work on frontier AI models",
-        "body": "Test today's most capable models against hard electrical engineering problems, on your schedule. US, CA and UK PhDs apply."
+        "headline": "Flexible AI evaluation work for PhD electrical engineers",
+        "body": "Fully remote, no shifts, no minimum hours. Fit paid expert review around your lab, firm or faculty role."
       },
       {
         "channel": "LinkedIn",
         "angle": "C",
-        "headline": "Your engineering judgment can shape how AI reasons about hardware",
-        "body": "AI is already being asked high-stakes technical questions. Help get the answers right as a PhD EE expert. Remote and flexible."
+        "headline": "Work hands-on with frontier AI models in your field",
+        "body": "Test today's most capable models on EE problems from RF design to control theory, and see where they fail. Paid, remote, flexible."
       },
       {
         "channel": "LinkedIn",
         "angle": "A",
-        "headline": "Flexible consulting-rate work for PhD electrical engineers",
-        "body": "Earn $80–$150 per hour evaluating AI on EE problems, around your day job or research. Apply, verify, start when ready."
+        "headline": "Your doctorate, valued at $80–$150 per hour",
+        "body": "Contract expert work reviewing AI outputs on electrical engineering. Apply in the US, Canada or UK; work remotely."
       },
       {
         "channel": "Search",
         "angle": "A",
-        "headline": "PhD EE Work: $80–$150/Hour",
-        "body": "Paid remote AI training for electrical engineering PhDs. Set your own hours. Apply now."
+        "headline": "PhD EE Work, $80–$150/hr",
+        "body": "Paid remote AI evaluation for electrical engineering PhDs. Apply to Outlier today."
       },
       {
         "channel": "Search",
         "angle": "B",
-        "headline": "Evaluate Frontier AI Models",
-        "body": "Work hands-on with leading AI models using your EE expertise. Remote, flexible."
+        "headline": "Flexible Remote Expert Work",
+        "body": "No shifts, no minimum hours. Paid AI review work that fits around your PhD career."
       },
       {
         "channel": "Search",
         "angle": "C",
-        "headline": "Shape How AI Handles EE",
-        "body": "Your PhD judgment helps AI give reliable answers on high-stakes engineering questions."
+        "headline": "Train Frontier AI as an EE",
+        "body": "Work hands-on with the most capable AI models. Remote, paid, for PhD engineers."
       },
       {
         "channel": "Search",
         "angle": "A",
-        "headline": "Remote Work for EE PhDs",
-        "body": "Flexible, no-minimum hours at $80–$150/hr reviewing AI on circuits and signals. Apply."
+        "headline": "Electrical Engineer PhD Jobs",
+        "body": "Earn $80–$150 an hour reviewing AI on circuits, signals and power. US, Canada, UK."
       },
       {
         "channel": "Display",
         "angle": "A",
-        "headline": "EE PhD? Earn $80–$150/hr",
-        "body": "Evaluate AI on electrical engineering problems. Fully remote, flexible hours. Apply."
+        "headline": "Earn $80–$150/hr as a PhD EE",
+        "body": "Remote, paid AI evaluation for electrical engineers. Choose your own hours."
       },
       {
         "channel": "Display",
         "angle": "B",
-        "headline": "Train Frontier AI on EE",
-        "body": "Hands-on access to leading models, applied to your own engineering expertise. PhD roles."
+        "headline": "Expert Work on Your Schedule",
+        "body": "Fully remote, no minimum hours. Keep your day job; add paid expert AI review."
       },
       {
         "channel": "Display",
         "angle": "C",
-        "headline": "Your Expertise Shapes AI",
-        "body": "Help AI models reason correctly about hardware, RF and power systems. Remote, PhD-level."
+        "headline": "Test Frontier AI on Real EE",
+        "body": "Get hands-on with leading AI models and apply your doctorate. Remote and paid."
       },
       {
         "channel": "Display",
-        "angle": "A",
-        "headline": "$80–$150/hr, Fully Remote",
-        "body": "No shifts, no minimums. Evaluate AI as a PhD electrical engineer, on your schedule."
+        "angle": "B",
+        "headline": "PhD Engineers: Work Remotely",
+        "body": "Flexible, paid expert tasks for electrical engineers in the US, Canada and UK."
       }
     ],
     "targeting": {
@@ -315,35 +331,34 @@
           "facet": "Job titles",
           "values": [
             "Research Scientist",
-            "Senior Design Engineer",
-            "RFIC Design Engineer",
             "Principal Engineer",
+            "RF Design Engineer",
+            "Power Systems Engineer",
+            "Professor of Electrical Engineering",
+            "Signal Processing Engineer",
             "Postdoctoral Researcher",
-            "Assistant Professor",
-            "Power Electronics Engineer",
-            "Signal Processing Engineer"
+            "Staff Engineer"
           ]
         },
         {
           "facet": "Skills",
           "values": [
             "Analog Circuit Design",
-            "RF Engineering",
+            "RFIC",
             "Power Electronics",
             "Signal Processing",
-            "Electromagnetics",
-            "VLSI",
+            "Power Systems",
             "Control Systems",
-            "Wireless Communications"
+            "VLSI",
+            "Electromagnetics"
           ]
         },
         {
           "facet": "Fields of study",
           "values": [
             "Electrical Engineering",
-            "Electrical and Computer Engineering",
-            "Applied Physics",
-            "Photonics"
+            "Electrical and Electronics Engineering",
+            "Electronics Engineering"
           ]
         },
         {
@@ -358,7 +373,7 @@
             "Semiconductors",
             "Higher Education",
             "Research Services",
-            "Telecommunications"
+            "Utilities"
           ]
         },
         {
@@ -367,7 +382,7 @@
             "Senior",
             "Director",
             "Manager",
-            "Entry (postdoc and early-career researchers)"
+            "Owner/Partner"
           ]
         },
         {
@@ -383,80 +398,45 @@
           "values": [
             "IEEE",
             "IEEE Solid-State Circuits Society",
+            "IEEE Power & Energy Society",
             "IEEE Signal Processing Society",
-            "IEEE Power Electronics Society",
-            "Semiconductor Engineering"
+            "Semiconductor Industry Professionals"
           ]
         },
         {
           "facet": "Exclusions",
           "values": [
-            "Students",
-            "Recruiters and Talent Acquisition",
-            "Interns",
-            "Sales and Marketing roles",
-            "Electricians and technicians"
+            "Students and interns",
+            "Recruiters and talent acquisition",
+            "Sales and marketing roles",
+            "Technicians and electricians",
+            "Master's-level or bachelor's-only profiles"
           ]
         }
       ],
       "searchKeywords": [
-        {
-          "keyword": "remote jobs for PhD electrical engineers",
-          "matchType": "Phrase"
-        },
-        {
-          "keyword": "flexible work for engineering PhD",
-          "matchType": "Phrase"
-        },
-        {
-          "keyword": "AI training jobs for engineers",
-          "matchType": "Phrase"
-        },
-        {
-          "keyword": "electrical engineering expert freelance",
-          "matchType": "Broad"
-        },
-        {
-          "keyword": "side income for postdoc engineer",
-          "matchType": "Broad"
-        },
-        {
-          "keyword": "paid AI model evaluation expert",
-          "matchType": "Phrase"
-        },
-        {
-          "keyword": "part-time remote electrical engineer PhD",
-          "matchType": "Exact"
-        },
-        {
-          "keyword": "evaluate AI models engineering",
-          "matchType": "Broad"
-        },
-        {
-          "keyword": "technical expert contract work remote",
-          "matchType": "Phrase"
-        },
-        {
-          "keyword": "EE PhD side job",
-          "matchType": "Exact"
-        },
-        {
-          "keyword": "AI trainer electrical engineering",
-          "matchType": "Exact"
-        },
-        {
-          "keyword": "remote consulting electrical engineering PhD",
-          "matchType": "Phrase"
-        }
+        "[phd electrical engineer remote work]",
+        "[ai training jobs for engineers]",
+        "[flexible work for engineering phd]",
+        "\"remote expert jobs electrical engineering\"",
+        "\"side income for professors\"",
+        "\"paid ai evaluation work\"",
+        "\"freelance electrical engineering consulting phd\"",
+        "\"remote contract work for postdocs\"",
+        "\"part time work for phd engineers\"",
+        "\"evaluate ai models for pay\"",
+        "engineering phd remote part time jobs",
+        "ai trainer electrical engineer",
+        "expert contributor ai engineering",
+        "academic side jobs remote"
       ],
       "negativeKeywords": [
-        "electrician",
         "internship",
         "entry level",
+        "electrician",
         "apprenticeship",
         "unpaid",
-        "free course",
-        "resume template"
+        "free course"
       ],
       "display": [
         {
@@ -465,39 +445,110 @@
             "analog circuit design",
             "RFIC",
             "power electronics",
-            "signal processing research",
-            "electromagnetics",
+            "grid modernization",
+            "signal processing",
+            "control theory",
+            "IEEE research",
             "semiconductor devices",
-            "IEEE conference",
-            "postdoc engineering"
+            "academic side income"
           ]
         },
         {
           "facet": "Placements / site types",
           "values": [
-            "IEEE Spectrum",
-            "EE Times",
-            "All About Circuits",
-            "Electronic Design",
-            "Semiconductor Engineering",
-            "University engineering department sites"
+            "IEEE Spectrum and engineering news sites",
+            "Semiconductor and EDA trade publications",
+            "Power and energy industry news",
+            "Academic career and faculty job sites",
+            "Technical forums and Q&A communities"
           ]
         },
         {
           "facet": "Audience segments",
           "values": [
-            "Engineers and researchers (in-market for freelance work)",
-            "Graduate degree holders in STEM",
+            "Electrical engineering professionals",
+            "Higher education faculty and researchers",
             "Semiconductor industry professionals",
-            "Academic researchers and faculty"
+            "Site visitors (retargeting)"
           ]
+        }
+      ]
+    },
+    "summary": {
+      "overview": "With 200 experts needed across the US, Canada and the UK, the plan is to start with precise, high-trust channels: LinkedIn targeted by title, skill and PhD, Google Search on intent for flexible expert work, and IEEE society channels. Add light programmatic display and retargeting to widen reach and bring back visitors who didn't apply. The target is large enough to need several EE sub-fields (IC, RF, power, signals), but credential-specific enough that broad consumer reach would waste spend.",
+      "recommendations": [
+        {
+          "kind": "Channel",
+          "name": "LinkedIn Sponsored Content",
+          "detail": "A",
+          "why": "Title, skill and PhD targeting reaches EE doctorates precisely, and a stated doctoral-level rate fits a professional network."
+        },
+        {
+          "kind": "Channel",
+          "name": "Google Search",
+          "detail": "B",
+          "why": "People searching for remote or part-time expert work are already looking for flexibility, so the schedule message matches their intent."
+        },
+        {
+          "kind": "Channel",
+          "name": "Association newsletter sponsorship",
+          "detail": "C",
+          "why": "Society newsletters put frontier AI access in front of engineers who follow the field closely, in a trusted context."
+        },
+        {
+          "kind": "Channel",
+          "name": "Programmatic display",
+          "detail": "B",
+          "why": "Contextual placements and retargeting add reach across EE sub-fields and bring back visitors who haven't applied."
+        },
+        {
+          "kind": "Community",
+          "name": "IEEE Solid-State Circuits Society",
+          "detail": "Job board post plus newsletter ad",
+          "why": "Concentrates PhD IC and analog designers, a core sub-field for this project."
+        },
+        {
+          "kind": "Community",
+          "name": "IEEE Power & Energy Society",
+          "detail": "Newsletter ad plus chapter outreach",
+          "why": "Opens the power systems and energy research population, which is heavily doctoral."
+        },
+        {
+          "kind": "Community",
+          "name": "IEEE Signal Processing Society",
+          "detail": "Newsletter ad plus community post",
+          "why": "Signal processing researchers are close to AI work and likely to find the tasks relevant to their own research."
+        },
+        {
+          "kind": "Event",
+          "name": "ISSCC 2027",
+          "detail": "Attend",
+          "why": "Draws IC designers in one place, so in-person networking and targeted LinkedIn ads around the dates can reach them."
+        },
+        {
+          "kind": "Event",
+          "name": "APEC 2027",
+          "detail": "Attend",
+          "why": "A large power electronics audience in March, useful for outreach and timing geo-targeted ads."
+        },
+        {
+          "kind": "Event",
+          "name": "IMS 2027",
+          "detail": "Attend",
+          "why": "Reaches RF and microwave specialists, a niche that is hard to find through general channels."
+        },
+        {
+          "kind": "Event",
+          "name": "IEEE PES General Meeting 2027",
+          "detail": "Attend",
+          "why": "Gathers power systems academics and utility researchers, supporting the power sub-field targets."
         }
       ]
     }
   },
   "meta": {
     "model": "claude-sonnet-5-5",
-    "seconds": 78,
-    "generatedAt": "2026-12-08T19:56:10.490Z"
+    "seconds": 91,
+    "generatedAt": "2026-12-08T20:46:50.196Z"
   }
 }

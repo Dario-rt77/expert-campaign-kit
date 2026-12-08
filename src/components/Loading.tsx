@@ -12,6 +12,7 @@ const STEPS: { id: StageId; label: string; detail: string }[] = [
   { id: "landing", label: "Writing the landing page", detail: "Outlier-branded, mobile-responsive HTML" },
   { id: "ads", label: "Writing 12 ad variants", detail: "LinkedIn · search · display, against character limits" },
   { id: "targeting", label: "Building the targeting brief", detail: "LinkedIn facets, keywords, display targeting" },
+  { id: "summary", label: "Writing the summary recommendation", detail: "Channels, angles, communities and events to prioritize" },
 ];
 
 type Props = {
@@ -42,7 +43,7 @@ export function Loading({ input, stage, searches, chars, onCancel, onExample }: 
         {input.domain} · {input.credential}
       </h1>
       <p className="muted" style={{ margin: "0 0 28px" }}>
-        {input.geographies.join(", ")} · {input.language} · ${input.rateMin}–{input.rateMax}/hr
+        {input.geographies.join(", ")} · {input.language} · ${input.rateMin}–{input.rateMax}/hr · {input.expertsNeeded} experts
       </p>
 
       <div className="card">

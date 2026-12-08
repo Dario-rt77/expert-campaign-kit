@@ -18,6 +18,7 @@ export function InputForm({ initial, error, onSubmit, onExample }: Props) {
   const [rateMin, setRateMin] = useState(initial ? String(initial.rateMin) : "");
   const [rateMax, setRateMax] = useState(initial ? String(initial.rateMax) : "");
   const [language, setLanguage] = useState(initial?.language ?? "English");
+  const [experts, setExperts] = useState(initial ? String(initial.expertsNeeded) : "");
   const preset = (initial?.geographies ?? ["United States"]).filter((g) => (GEOGRAPHIES as readonly string[]).includes(g));
   const [geos, setGeos] = useState<string[]>(preset);
   const [otherGeo, setOtherGeo] = useState(
@@ -38,9 +39,19 @@ export function InputForm({ initial, error, onSubmit, onExample }: Props) {
     if (domain.trim().length < 2) return setLocalError("Enter a target domain.");
     if (!Number.isFinite(min) || !Number.isFinite(max) || min <= 0 || max <= 0) return setLocalError("Enter an hourly rate range.");
     if (min > max) return setLocalError("Minimum rate must be less than or equal to the maximum.");
+    const n = Number(experts);
+    if (!Number.isFinite(n) || n < 1) return setLocalError("Enter how many experts you need to source.");
     if (geographies.length === 0) return setLocalError("Pick at least one geography.");
     setLocalError(null);
-    onSubmit({ domain: domain.trim(), credential, rateMin: Math.round(min), rateMax: Math.round(max), geographies, language });
+    onSubmit({
+      domain: domain.trim(),
+      credential,
+      rateMin: Math.round(min),
+      rateMax: Math.round(max),
+      geographies,
+      language,
+      expertsNeeded: Math.round(n),
+    });
   }
 
   const shownError = localError ?? error;
@@ -88,6 +99,13 @@ export function InputForm({ initial, error, onSubmit, onExample }: Props) {
             <div className="field">
               <label htmlFor="rmax">Hourly rate — max (USD)</label>
               <input id="rmax" className="input" type="number" inputMode="numeric" min={1} value={rateMax} onChange={(e) => setRateMax(e.target.value)} placeholder="e.g. 200" />
+            </div>
+          </div>
+
+          <div className="row">
+            <div className="field">
+              <label htmlFor="experts">Number of experts to source</label>
+              <input id="experts" className="input" type="number" inputMode="numeric" min={1} value={experts} onChange={(e) => setExperts(e.target.value)} placeholder="e.g. 50" />
             </div>
             <div className="field">
               <label htmlFor="lang">Working language</label>
@@ -150,7 +168,7 @@ export function InputForm({ initial, error, onSubmit, onExample }: Props) {
             </span>
             Interventional cardiology
           </div>
-          <p>Board-certified MDs · United States · English · $150–250/hr</p>
+          <p>Board-certified MDs · United States · English · $150–250/hr · 50 experts</p>
           <span className="example-link">Open example →</span>
         </button>
         <button type="button" className="example-card" onClick={() => onExample("ee")}>
@@ -162,7 +180,7 @@ export function InputForm({ initial, error, onSubmit, onExample }: Props) {
             </span>
             PhD electrical engineering
           </div>
-          <p>PhD holders · US, Canada, UK · English · $80–150/hr</p>
+          <p>PhD holders · US, Canada, UK · English · $80–150/hr · 200 experts</p>
           <span className="example-link">Open example →</span>
         </button>
         <div className="callout">

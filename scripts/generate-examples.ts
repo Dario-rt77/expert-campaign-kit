@@ -25,6 +25,7 @@ const EXAMPLES: Record<string, CampaignInput> = {
     rateMax: 250,
     geographies: ["United States"],
     language: "English",
+    expertsNeeded: 50,
   },
   ee: {
     domain: "PhD electrical engineering",
@@ -33,6 +34,7 @@ const EXAMPLES: Record<string, CampaignInput> = {
     rateMax: 150,
     geographies: ["United States", "Canada", "United Kingdom"],
     language: "English",
+    expertsNeeded: 200,
   },
 };
 

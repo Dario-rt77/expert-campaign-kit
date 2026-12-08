@@ -12,15 +12,16 @@ export type GenEvent =
   | { type: "done"; pkg: KitPackage }
   | { type: "error"; message: string };
 
-export type StageId = "brief" | "search" | "audience" | "angles" | "landing" | "ads" | "targeting";
+export type StageId = "brief" | "search" | "audience" | "angles" | "landing" | "ads" | "targeting" | "summary";
 
 // Order matters: a stage is reached once its key shows up in the streamed JSON.
 const SECTION_KEYS: [StageId, string][] = [
   ["audience", '"audience"'],
   ["angles", '"angles"'],
-  ["landing", '"landingPage"'],
+  ["landing", '"landingPageHtml"'],
   ["ads", '"ads"'],
   ["targeting", '"targeting"'],
+  ["summary", '"summary"'],
 ];
 
 const OUTPUT_FORMAT = zodOutputFormat(KitSchema);

@@ -6,7 +6,7 @@ import { ANGLE_COLOR, CopyButton } from "./Shell";
 
 type K = { kit: CampaignKit };
 
-function NamedList({ title, items }: { title: string; items: { name: string; note: string }[] }) {
+function NamedList({ title, items }: { title: string; items: { name: string; note: string; url: string }[] }) {
   if (items.length === 0) return null;
   return (
     <section className="card">
@@ -14,12 +14,28 @@ function NamedList({ title, items }: { title: string; items: { name: string; not
       <ul className="list">
         {items.map((it) => (
           <li key={it.name}>
-            <strong>{it.name}</strong>
+            <strong>
+              <PlaceLink name={it.name} url={it.url} />
+            </strong>
             {it.note && <span className="note"> — {it.note}</span>}
           </li>
         ))}
       </ul>
     </section>
+  );
+}
+
+function PlaceLink({ name, url }: { name: string; url: string }) {
+  const href = safeHref(url);
+  if (!href) return <>{name}</>;
+  return (
+    <a href={href} target="_blank" rel="noopener noreferrer" className="ext-link">
+      {name}
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d="M7 17 17 7M8 7h9v9" />
+      </svg>
+      <span className="sr-only"> (opens in a new tab)</span>
+    </a>
   );
 }
 
@@ -133,13 +149,20 @@ export function AudienceTab({ kit }: K) {
         </div>
       </section>
 
-      <section className="card span-all">
-        <h2>What motivates them to take flexible paid work</h2>
-        <ul className="list">
+      <section className="card span-all motivations">
+        <div className="motivations-head">
+          <span className="motivations-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M12 21s-7-4.4-9.3-9A5.2 5.2 0 0 1 12 6.6 5.2 5.2 0 0 1 21.3 12C19 16.6 12 21 12 21z" />
+            </svg>
+          </span>
+          <h2>Expert&apos;s motivations</h2>
+        </div>
+        <ol className="motivations-list">
           {a.motivations.map((m) => (
             <li key={m}>{m}</li>
           ))}
-        </ul>
+        </ol>
       </section>
     </div>
   );
@@ -176,13 +199,6 @@ export function PositioningTab({ kit }: K) {
               <span className="vp-tag" style={{ fontWeight: 600 }}>
                 Leads: {ang.leadValueProp}
               </span>
-              {ang.supportingValueProps
-                .filter((v) => v !== ang.leadValueProp)
-                .map((v) => (
-                  <span key={v} className="vp-tag">
-                    {v}
-                  </span>
-                ))}
             </div>
           </article>
         ))}
@@ -207,7 +223,7 @@ export function PositioningTab({ kit }: K) {
                 <tr key={vp}>
                   <td>{vp}</td>
                   {angles.map((a) => {
-                    const role = a.leadValueProp === vp ? "Lead" : a.supportingValueProps.includes(vp) ? "Supporting" : "—";
+                    const role = a.leadValueProp === vp ? "Lead" : "—";
                     return (
                       <td key={a.id} style={{ fontWeight: role === "Lead" ? 600 : 400, color: role === "—" ? "var(--placeholder)" : undefined }}>
                         {role}
@@ -229,7 +245,8 @@ export function PositioningTab({ kit }: K) {
 export function LandingTab({ kit }: K) {
   const [view, setView] = useState<"preview" | "html">("preview");
   const [device, setDevice] = useState<"desktop" | "mobile">("desktop");
-  const html = kit.landingPage.html;
+  const html = kit.landingPageHtml;
+  const title = html.match(/<title>([^<]*)<\/title>/i)?.[1] ?? "Landing page";
 
   function openTab() {
     const url = URL.createObjectURL(new Blob([html], { type: "text/html" }));
@@ -279,7 +296,7 @@ export function LandingTab({ kit }: K) {
               <span className="dot" />
               <span className="dot" />
               <span className="dot" />
-              <span className="label">{kit.landingPage.title}</span>
+              <span className="label">{title}</span>
             </div>
             {/* No allow-scripts: generated HTML is untrusted and must not run code. */}
             <iframe title="Generated landing page preview" sandbox="allow-popups" srcDoc={html} />
@@ -435,13 +452,19 @@ function Facet({ title, items }: { title: string; items: string[] }) {
   );
 }
 
+function parseKeyword(raw: string): { keyword: string; matchType: string } {
+  const k = raw.trim();
+  if (k.startsWith("[") && k.endsWith("]")) return { keyword: k.slice(1, -1), matchType: "Exact" };
+  if (k.length > 1 && /^["“]/.test(k) && /["”]$/.test(k)) return { keyword: k.slice(1, -1), matchType: "Phrase" };
+  return { keyword: k, matchType: "Broad" };
+}
+
 const facetsText = (facets: { facet: string; values: string[] }[]) => facets.map((f) => `${f.facet}: ${f.values.join(", ")}`).join("\n");
 
 export function TargetingTab({ kit }: K) {
   const t = kit.targeting;
-  const kwText = t.searchKeywords
-    .map((k) => (k.matchType === "Exact" ? `[${k.keyword}]` : k.matchType === "Phrase" ? `"${k.keyword}"` : k.keyword))
-    .join("\n");
+  const kwText = t.searchKeywords.join("\n");
+  const keywords = t.searchKeywords.map(parseKeyword);
 
   return (
     <div className="grid-auto">
@@ -470,7 +493,7 @@ export function TargetingTab({ kit }: K) {
             </tr>
           </thead>
           <tbody>
-            {t.searchKeywords.map((k) => (
+            {keywords.map((k) => (
               <tr key={k.keyword + k.matchType}>
                 <td>{k.keyword}</td>
                 <td className="dim" style={{ textAlign: "right", paddingRight: 0 }}>
@@ -502,6 +525,139 @@ export function TargetingTab({ kit }: K) {
           ))}
         </dl>
       </section>
+    </div>
+  );
+}
+
+/* ---------------- 6. Summary recommendation ---------------- */
+
+export function SummaryTab({ kit }: K) {
+  const recs = kit.summary.recommendations;
+  const kind = (k: string) => recs.filter((r) => r.kind.toLowerCase() === k);
+  const channels = kind("channel");
+  const communities = kind("community").slice(0, 3);
+  const events = kind("event");
+  const angle = (id: string) => kit.angles.find((a) => a.id === id.trim().toUpperCase());
+  const place = (name: string) => kit.audience.places.find((p) => p.name.toLowerCase() === name.toLowerCase());
+  const event = (name: string) => kit.audience.upcomingEvents.find((e) => e.name.toLowerCase() === name.toLowerCase());
+
+  const plain = [
+    `Summary: ${kit.summary.overview}`,
+    "",
+    "Channels:",
+    ...channels.map((c) => `- ${c.name} — Angle ${c.detail}${angle(c.detail) ? ` (${angle(c.detail)!.name})` : ""}: ${c.why}`),
+    "",
+    "Top communities:",
+    ...communities.map((c) => `- ${c.name} — ${c.detail}: ${c.why}`),
+    ...(events.length ? ["", "Events:", ...events.map((e) => `- ${e.detail}: ${e.name}${event(e.name) ? ` (${event(e.name)!.dates})` : ""} — ${e.why}`)] : []),
+  ].join("\n");
+
+  return (
+    <div className="stack">
+      <section className="card summary-hero">
+        <div className="card-head">
+          <h2>Recommendation</h2>
+          <CopyButton text={plain} label="Copy summary" />
+        </div>
+        <p>{kit.summary.overview}</p>
+      </section>
+
+      <section className="card">
+        <h2>1 · Recommended marketing channels and the angle for each</h2>
+        <div className="table-wrap">
+          <table className="table" style={{ minWidth: 620 }}>
+            <thead>
+              <tr>
+                <th>Channel</th>
+                <th>Lead angle</th>
+                <th>Why</th>
+              </tr>
+            </thead>
+            <tbody>
+              {channels.map((c) => {
+                const a = angle(c.detail);
+                return (
+                  <tr key={c.name}>
+                    <td className="strong">{c.name}</td>
+                    <td style={{ whiteSpace: "nowrap" }}>
+                      {a ? (
+                        <span className="angle-badge" style={{ background: ANGLE_COLOR[a.id] }}>
+                          {a.id} · {a.name}
+                        </span>
+                      ) : (
+                        c.detail
+                      )}
+                    </td>
+                    <td className="dim">{c.why}</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div className="grid-auto">
+        <section className="card">
+          <h2>2 · Top 3 associations and communities</h2>
+          <ol className="rank-list">
+            {communities.map((c) => {
+              const p = place(c.name);
+              return (
+                <li key={c.name}>
+                  <div className="strong">
+                    <PlaceLink name={c.name} url={p?.url ?? ""} />
+                  </div>
+                  <div className="small" style={{ color: "var(--accent-text)", fontWeight: 600, margin: "2px 0 4px" }}>
+                    {c.detail}
+                  </div>
+                  <div className="small muted">{c.why}</div>
+                </li>
+              );
+            })}
+          </ol>
+        </section>
+
+        <section className="card">
+          <h2>3 · Events to sponsor or attend</h2>
+          {events.length === 0 ? (
+            <p className="small muted" style={{ margin: 0 }}>
+              No upcoming US events were found for this population, so none are recommended.
+            </p>
+          ) : (
+            <ul className="event-list">
+              {events.map((e) => {
+                const ev = event(e.name);
+                const href = ev ? safeHref(ev.sourceUrl) : null;
+                return (
+                  <li key={e.name}>
+                    <span className={`action-tag action-${e.detail.toLowerCase()}`}>{e.detail}</span>
+                    <div>
+                      <div className="strong">
+                        {href ? (
+                          <a href={href} target="_blank" rel="noopener noreferrer" className="ext-link">
+                            {e.name}
+                          </a>
+                        ) : (
+                          e.name
+                        )}
+                      </div>
+                      {ev && (
+                        <div className="small muted">
+                          {ev.dates} · {ev.location}
+                        </div>
+                      )}
+                      <div className="small" style={{ marginTop: 4, color: "var(--muted)" }}>
+                        {e.why}
+                      </div>
+                    </div>
+                  </li>
+                );
+              })}
+            </ul>
+          )}
+        </section>
+      </div>
     </div>
   );
 }

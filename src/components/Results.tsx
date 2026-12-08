@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import type { KitPackage } from "@/lib/schema";
-import { AudienceTab, PositioningTab, LandingTab, AdsTab, TargetingTab } from "./Tabs";
+import { AudienceTab, PositioningTab, LandingTab, AdsTab, TargetingTab, SummaryTab } from "./Tabs";
 
 const TABS = [
   { id: "audience", label: "1 · Audience brief" },
@@ -10,6 +10,7 @@ const TABS = [
   { id: "landing", label: "3 · Landing page" },
   { id: "ads", label: "4 · Ad copy" },
   { id: "targeting", label: "5 · Targeting" },
+  { id: "summary", label: "6 · Summary recommendation" },
 ] as const;
 type TabId = (typeof TABS)[number]["id"];
 
@@ -39,6 +40,7 @@ export function Results({ pkg }: { pkg: KitPackage }) {
           </h1>
           <p className="results-sub">
             {input.geographies.join(", ")} · {input.language} · ${input.rateMin}–{input.rateMax}/hr
+            {input.expertsNeeded ? ` · ${input.expertsNeeded} experts to source` : ""}
           </p>
           <div className="tabs" role="tablist" aria-label="Result sections">
             {TABS.map((t, i) => (
@@ -66,6 +68,7 @@ export function Results({ pkg }: { pkg: KitPackage }) {
         {tab === "landing" && <LandingTab kit={kit} />}
         {tab === "ads" && <AdsTab kit={kit} />}
         {tab === "targeting" && <TargetingTab kit={kit} />}
+        {tab === "summary" && <SummaryTab kit={kit} />}
       </main>
     </>
   );

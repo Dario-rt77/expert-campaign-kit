@@ -49,13 +49,17 @@ input::placeholder { color: var(--placeholder); }
   max-width: 1200px; margin: 0 auto; padding: 0 24px; height: 64px;
   display: flex; align-items: center; justify-content: space-between; gap: 16px;
 }
-.brand { display: flex; align-items: center; gap: 12px; }
+.brand {
+  display: flex; align-items: center; gap: 12px; background: none; border: 0; padding: 6px 8px; margin-left: -8px;
+  color: inherit; cursor: pointer; border-radius: 8px; text-align: left;
+}
+.brand:hover { background: #1a1a22; }
 .brand-mark {
   width: 28px; height: 28px; border-radius: 7px; background: var(--accent);
   display: flex; align-items: center; justify-content: center;
 }
 .brand-name { font-family: var(--font-head); font-weight: 600; font-size: 17px; }
-.brand-sub { color: #a1a1ad; font-size: 14px; }
+.brand-sub { color: #c9c9d3; font-weight: 500; }
 .topbar-btn {
   color: #fff; background: transparent; font-size: 14px; font-weight: 600;
   border: 1px solid #3a3a44; border-radius: 8px; padding: 8px 14px; cursor: pointer;
@@ -116,6 +120,41 @@ input::placeholder { color: var(--placeholder); }
 .table td { padding: 11px 12px 11px 0; border-top: 1px solid var(--divider); vertical-align: top; }
 .table td.strong { font-weight: 600; }
 .table td.dim { color: var(--muted); }
+
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.ext-link { display: inline-flex; align-items: center; gap: 4px; text-decoration: none; }
+.ext-link:hover { text-decoration: underline; }
+.strong { font-weight: 600; }
+
+/* Expert's motivations: stands out from the neutral cards */
+.motivations { background: var(--ink); border-color: var(--ink); color: #fff; }
+.motivations-head { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+.motivations-head h2 { margin: 0; color: #fff; font-size: 20px; }
+.motivations-icon { width: 34px; height: 34px; border-radius: 9px; background: var(--accent); display: flex; align-items: center; justify-content: center; flex: none; }
+.motivations-list { margin: 0; padding: 0; list-style: none; counter-reset: m; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.motivations-list li {
+  counter-increment: m; background: #1c1c24; border: 1px solid #2c2c36; border-radius: 12px; padding: 14px 16px 14px 48px;
+  position: relative; font-size: 14px; line-height: 1.55; color: #e6e6ee;
+}
+.motivations-list li::before {
+  content: counter(m); position: absolute; left: 14px; top: 13px; width: 24px; height: 24px; border-radius: 999px;
+  background: var(--accent); color: #fff; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center;
+}
+
+/* Summary recommendation */
+.summary-hero { background: var(--accent-soft); border-color: #dcd5ff; }
+.summary-hero p { margin: 0; font-size: 16px; line-height: 1.6; color: #2e2a4a; }
+.rank-list { margin: 0; padding: 0; list-style: none; counter-reset: r; display: flex; flex-direction: column; gap: 16px; }
+.rank-list li { counter-increment: r; position: relative; padding-left: 40px; font-size: 14px; line-height: 1.5; }
+.rank-list li::before {
+  content: counter(r); position: absolute; left: 0; top: 0; width: 28px; height: 28px; border-radius: 8px;
+  background: var(--ink); color: #fff; font-weight: 700; font-size: 13px; display: flex; align-items: center; justify-content: center;
+}
+.event-list { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 16px; font-size: 14px; line-height: 1.5; }
+.event-list li { display: flex; gap: 12px; align-items: flex-start; }
+.action-tag { flex: none; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; padding: 4px 8px; border-radius: 6px; background: var(--chip); color: var(--text); min-width: 68px; text-align: center; }
+.action-sponsor { background: var(--accent-text); color: #fff; }
+.action-exhibit { background: var(--angle-c); color: #fff; }
 
 /* ---------- Form ---------- */
 .form-page { padding: 48px 0 64px; display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start; }
@@ -227,7 +266,8 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .facet-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
 
 @media (max-width: 640px) {
-  .brand-sub, .topbar-note { display: none; }
+  .topbar-note { display: none; }
+  .brand-name { font-size: 15px; }
   .card { padding: 18px; }
   .preview-stage { padding: 10px; }
   .preview-frame iframe { height: 640px; }

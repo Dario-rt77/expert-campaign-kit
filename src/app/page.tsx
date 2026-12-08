@@ -101,7 +101,7 @@ export default function Home() {
 
   return (
     <>
-      <TopBar onNew={view === "results" ? reset : undefined} />
+      <TopBar onHome={reset} onNew={view === "results" ? reset : undefined} />
       {view === "form" && <InputForm initial={input} error={error} onSubmit={generate} onExample={showExample} />}
       {view === "loading" && input && (
         <Loading input={input} stage={stage} searches={searches} chars={chars} onCancel={reset} onExample={() => showExample(pickExample(input))} />
